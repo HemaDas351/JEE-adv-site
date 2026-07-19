@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JEE Advanced Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    /* Box1 Section */
+    .box1 {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      background: linear-gradient(to right, #ffffff, #e8f5e9);
+      border-bottom: 2px solid #c8e6c9;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .a1, .a3 {
+      flex: 1;
+      text-align: center;
+    }
+
+    .a1 img, .a3 img {
+      max-width: 120px;
+      height: auto;
+    }
+
+    .a2, .a4 {
+      flex: 2;
+      text-align: center;
+    }
+
+    .a2 .hindi1, .a2 .eng, .a4 .hindi2, .a4 .orange {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .a2 .hindi1, .a2 .eng {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .a4 .hindi2 {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .a4 .orange {
+      color: #ff9800;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #086229;
+      color: white;
+      padding: 12px 20px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: white;
+      padding: 10px 15px;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin: 5px;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+
+    .navbar a:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .menu-icon {
+      font-size: 28px;
+      cursor: pointer;
+      display: none;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 768px) {
+      .menu-icon {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .box1 {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .a1 img, .a3 img {
+        max-width: 90px;
+      }
+    }
+
+    /* Image Section */
+    .image img {
+      width: 100%;
+      height: auto;
+      margin-top: 20px;
+    }
+
+    /* Content Section */
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin: 20px;
+      gap: 20px;
+    }
+
+    .b2, .b3, .b4 {
+      flex: 1 1 300px;
+      padding: 20px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .b2:hover, .b3:hover, .b4:hover {
+      transform: translateY(-8px);
+    }
+
+    .quick, .links, .contact {
+      font-size: 20px;
+      font-weight: bold;
+      color: #086229;
+      margin-bottom: 15px;
+    }
+
+    .button, .button1 {
+      display: block;
+      width: 100%;
+      text-align: center;
+      margin: 8px 0;
+      padding: 10px;
+      font-size: 15px;
+      border-radius: 5px;
+      border: 1px solid #086229;
+      background-color: white;
+      color: #086229;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .button:hover, .button1:hover {
+      background-color: #086229;
+      color: white;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #e4ecec;
+      text-align: center;
+      padding: 15px;
+      font-size: 16px;
+      color: red;
+      margin-top: 40px;
+    }
+
+    /* FAQ Section */
+    .faq {
+      margin: 30px;
+    }
+
+    .faq-item {
+      margin-bottom: 10px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 10px;
+    }
+
+    .question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #e7f5e8;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .question:hover {
+      background: #c8e6c9;
+    }
+
+    .question h2 {
+      font-size: 18px;
+      margin: 0;
+      flex: 1;
+      color: #086229;
+    }
+
+    .toggle-icon {
+      font-size: 20px;
+      color: #086229;
+      margin-left: 10px;
+      transition: transform 0.3s;
+    }
+
+    .answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      padding: 0 12px;
+    }
+
+    .answer p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+  </style>
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("show");
+    }
+
+    function toggleFAQ(questionElement) {
+      const answer = questionElement.nextElementSibling;
+      const icon = questionElement.querySelector('.toggle-icon');
+
+      document.querySelectorAll('.faq .answer').forEach((el) => {
+        if (el !== answer) {
+          el.style.maxHeight = null;
+          el.style.paddingTop = 0;
+          el.style.paddingBottom = 0;
+          el.previousElementSibling.querySelector('.toggle-icon').textContent = '+';
+        }
+      });
+
+      if (answer.style.maxHeight) {
+        answer.style.maxHeight = null;
+        answer.style.paddingTop = 0;
+        answer.style.paddingBottom = 0;
+        icon.textContent = '+';
+      } else {
+        answer.style.maxHeight = answer.scrollHeight + "px";
+        answer.style.paddingTop = "10px";
+        answer.style.paddingBottom = "10px";
+        icon.textContent = '−';
+      }
+    }
+  </script>
+</head>
+<body>
+
+<!-- Box1 Section -->
+<div class="box1">
+  <div class="a1"><img src="images/jee_logo.png" alt="JEE Logo"></div>
+  <div class="a2"><p><span class="hindi1">संयुक्त प्रवेश परीक्षा (उच्च) २०२४</span><span class="eng">Joint Entrance Examination (Advanced) 2024</span></p></div>
+  <div class="a3"><img src="images/iit_logo.png" alt="IIT Logo"></div>
+  <div class="a4"><p><span class="hindi2">भारतीय प्रौद्योगिकी संस्थान मद्रास</span><span class="eng"> Institute of Technology Madras</span><span class="orange">आयोजन संस्थान | Organizing Institute</span></p></div>
+</div>
+
+<!-- Navbar -->
+<div class="navbar">
+  <span class="menu-icon" onclick="toggleMenu()">&#9776;</span>
+  <div class="nav-links" id="navLinks">
+    <a href="basic.html">Home</a>
+    <a href="impdates.html">Imp Dates</a>
+    <a href="examination.html">Examination</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="resources.html">Resources</a>
+    <a href="admission.html">Admission</a>
+    <a href="archive.html">Archive</a>
+    <a href="faq.html">FAQs</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</div>
+
+<!-- Image Section -->
+<div class="image">
+  <img src="images/main.png" alt="Main Image">
+</div>
+
+<!-- FAQ Section -->
+<div class="faq">
+  <h1 style="margin-bottom: 15px; color: #086229;">Frequently Asked Questions (FAQ)</h1>
+
+  <div class="faq-item">
+    <div class="question" onclick="toggleFAQ(this)">
+      <span class="toggle-icon">+</span>
+      <h2>What is JEE Advanced?</h2>
+    </div>
+    <div class="answer">
+      <p>JEE Advanced is an entrance exam for admission to the Indian Institutes of Technology (IITs). It is conducted after JEE Main and is the second stage of the Joint Entrance Examination (JEE) for undergraduate engineering courses.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="question" onclick="toggleFAQ(this)">
+      <span class="toggle-icon">+</span>
+      <h2>What is the eligibility for JEE Advanced?</h2>
+    </div>
+    <div class="answer">
+      <p>The candidate must have qualified JEE Main and meet other eligibility criteria set by the organizing institute.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Content Section -->
+<div class="content">
+  <div class="b2">
+    <h2 class="quick">Quick Links</h2>
+    <a class="button" href="#">Schedule</a>
+    <a class="button" href="#">Syllabus</a>
+    <a class="button" href="#">Eligibility Criteria</a>
+    <a class="button" href="#">Foreign Candidates</a>
+    <a class="button" href="#">Registration</a>
+  </div>
+  <div class="b3">
+    <h2 class="links">Important Links</h2>
+    <a class="button1" href="#">IIT Council</a>
+    <a class="button1" href="#">JEE (Main)</a>
+    <a class="button1" href="#">JoSAA</a>
+    <a class="button1" href="#">CSAB</a>
+    <a class="button1" href="#">JEE(Adv) 2023 Results</a>
+  </div>
+  <div class="b4">
+    <h2 class="contact">Contact Us</h2>
+    Organizing Champions<br>
+    JEE(Advanced) 2024<br>
+    JEE Office<br>
+    IIT Madras<br>
+    Chennai-600036.<br>
+    <span>E-mail: <a href="mailto:orgjee@iitm.ac.in">orgjee@iitm.ac.in</a></span><br>
+    <span>Phone: +91-44-22786581</span><br>
+    <span>Mon-Fri: 10:00 AM to 1:00 PM, 2:00 PM to 5:30 PM</span>
+  </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  &copy; JEE (Advanced) 2024. All Rights Reserved.
+</div>
+
+</body>
+</html>

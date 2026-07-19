@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JEE (Advanced) 2024 - Archive</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      background-color: #2e7d32;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+      color: white;
+      position: relative;
+    }
+
+    .navbar h1 {
+      font-size: 1.5rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      height: 3px;
+      width: 25px;
+      background: white;
+      margin: 4px 0;
+      transition: all 0.3s;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 10px;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main-content {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .archive-list {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .archive-list li {
+      background-color: #e8f5e9;
+      border: 1px solid #2e7d32;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+
+    .archive-list li:hover {
+      background-color: #c8e6c9;
+    }
+
+    .archive-list a {
+      color: #2e7d32;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .archive-list a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      nav {
+        width: 100%;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        background-color: #2e7d32;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 1000;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        margin: 10px 0;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="navbar">
+    <h1>JEE (Advanced) 2024</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="basic.html">Home</a></li>
+        <li><a href="impdates.html">Imp Dates</a></li>
+        <li><a href="examination.html">Examination</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li><a href="archive.html">Archive</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h2>Archive - Past JEE Advanced Resources</h2>
+    <ul class="archive-list">
+      <li><a href="https://jeeadv.ac.in/archive/2023_question_paper.pdf" target="_blank">JEE Advanced 2023 Question Papers</a></li>
+      <li><a href="https://jeeadv.ac.in/archive/2023_answer_key.pdf" target="_blank">JEE Advanced 2023 Answer Keys</a></li>
+      <li><a href="https://jeeadv.ac.in/archive/2022_question_paper.pdf" target="_blank">JEE Advanced 2022 Question Papers</a></li>
+      <li><a href="https://jeeadv.ac.in/archive/2022_answer_key.pdf" target="_blank">JEE Advanced 2022 Answer Keys</a></li>
+      <li><a href="https://jeeadv.ac.in/archive/2021_question_paper.pdf" target="_blank">JEE Advanced 2021 Question Papers</a></li>
+      <li><a href="https://jeeadv.ac.in/archive/2021_answer_key.pdf" target="_blank">JEE Advanced 2021 Answer Keys</a></li>
+      <!-- Add more archived links as needed -->
+    </ul>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 JEE Resources. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById('navLinks');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+</body>
+
+</html>

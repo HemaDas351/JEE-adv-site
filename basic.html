@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEE Advance Website</title>
+<style>
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+  }
+
+  .box1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+
+  .a1, .a3 {
+    flex: 1;
+  }
+
+  .a1 img, .a3 img {
+    max-width: 120px;
+    width: 100%;
+    height: auto;
+  }
+
+  .a2, .a4 {
+    flex: 2;
+    text-align: center;
+  }
+
+  .a2 p, .a4 p {
+    margin-bottom: 5px;
+  }
+
+  .a2 .hindi1, .a2 .eng {
+    font-size: 28px;
+    font-weight: bold;
+  }
+
+  .a4 .hindi2 {
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  .a4 .orange {
+    color: rgb(255, 154, 2);
+    font-weight: bold;
+  }
+
+  /* Navbar */
+  .navbar {
+    background-color: #086229;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    font-weight: bold;
+  }
+
+  .navbar a {
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background 0.3s;
+  }
+
+  .navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  /* Mobile Navigation */
+  .menu-icon {
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    margin: 5px;
+  }
+
+  @media (max-width: 768px) {
+    .menu-icon {
+      display: block;
+    }
+
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      width: 100%;
+      text-align: center;
+    }
+
+    .nav-links.show {
+      display: flex;
+    }
+
+    .box1 {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .box1 .a2, .box1 .a4 {
+      text-align: center;
+      padding: 10px;
+    }
+
+    .a1 img, .a3 img {
+      max-width: 100px;
+    }
+  }
+  .image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .update {
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+    font-size: larger;
+    font-weight: bolder;
+    color: red;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .content {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px 10px;
+  }
+
+  .b1 {
+    width: 65%;
+    background-color: white;
+    border: 1px solid #d8d3d3;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .small {
+    width: 35%;
+    background-color: white;
+    border: 1px solid #d8d3d3;
+    text-align: center;
+    padding-left: 10px;
+    box-sizing: border-box;
+  }
+
+  .i {
+    border: 1px solid rgb(52, 94, 52);
+    text-align: left;
+    padding: 10px;
+    margin: 10px 0;
+  }
+
+  .button, .button1 {
+    width: 100%;
+    margin-bottom: 5px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: #086229;
+    color: white;
+    font-weight: bold;
+  }
+
+  .footer {
+    width: 100%;
+    background-color: #086229;
+    text-align: center;
+    font-size: 16px;
+    color: white;
+    padding: 10px;
+  }
+
+  /* === Responsive Design === */
+  @media (max-width: 1024px) {
+    .b1 {
+      width: 100%;
+    }
+    .small {
+      width: 100%;
+    }
+    .navbar a {
+      padding: 5px 15px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .box1 {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .a1, .a2, .a3, .a4 {
+      width: 100%;
+      padding: 5px 0;
+    }
+    .navbar {
+      flex-direction: column;
+    }
+    .navbar a {
+      display: block;
+      padding: 10px;
+    }
+    .content {
+      flex-direction: column;
+    }
+    .b1, .small {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+
+<script>
+  function toggleMenu() {
+    var navLinks = document.getElementById("navLinks");
+    navLinks.classList.toggle("show");
+  }
+</script>
+
+<body>
+
+<div class="box1">
+  <div class="a1"><img src="images/jee_logo.png" alt="JEE Logo"></div>
+  <div class="a2"><p><span class="hindi1">संयुक्त प्रवेश परीक्षा (उच्च) २०२४</span><br><span class="eng">Joint Entrance Examination (Advanced) 2024</span></p></div>
+  <div class="a3"><img src="images/iit_logo.png" alt="IIT Logo"></div>
+  <div class="a4"><p><span class="hindi2">भारतीय प्रौद्योगिकी संस्थान मद्रास</span><br><span class="eng">Institute of Technology Madras</span><br><span class="orange">आयोजन संस्थान | Organizing Institute</span></p></div>
+</div>
+
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <span class="menu-icon" onclick="toggleMenu()">&#9776;</span>
+    <div class="nav-links" id="navLinks">
+      <a href="basic.html">Home</a>
+      <a href="impdates.html">Important Dates</a>
+      <a href="examination.html">Examination</a>
+      <a href="download.html">Downloads</a>
+      <a href="resources.html">Resources</a>
+      <a href="admission.html">Admission</a>
+      <a href="archive.html">Archive</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+<div class="image"><img src="images/main.png" alt="Main Image"></div>
+
+<div class="update"><p><marquee direction="left">JEE (Advanced) 2024 Final answer keys are available now | JEE (Advanced) 2024 Result is announced</marquee></p></div>
+
+<div class="content">
+  <div class="b1">
+    <h1>Important Announcements</h1>
+    <div class="i">
+      <h2>Online Registration for Foreign National Candidates</h2>
+      Online Registration for JEE (Advanced) 2024 is now open for Foreign National Candidates (including OCI / PIO Candidates who have secured OCI/PIO card on or after 04.03.2021). Please <a href="#" class="linkreg">Click here</a> to visit the Registration Portal.<br><span style="color:red;">[ Posted on April 16, 2024, 17:00 IST ]</span>
+    </div>
+    <div class="i">
+      <h2>JEE (Advanced) 2024 Admit Card Available</h2>
+      The JEE (Advanced) 2024 admit card is now available for download. All candidates are advised to download their admit card from the official portal before the exam date.<br><span style="color:red;">[ Posted on April 20, 2024, 10:00 IST ]</span>
+    </div>
+    <div class="i">
+      <h2>JEE (Advanced) 2024 Mock Test Available</h2>
+      A mock test for JEE (Advanced) 2024 is available online to help candidates practice for the exam. Please visit the <a href="#">mock test portal</a> to attempt it.<br><span style="color:red;">[ Posted on April 25, 2024, 14:30 IST ]</span>
+    </div>
+    <div class="i">
+      <h2>JEE (Advanced) 2024 Result Date Announced</h2>
+      The result for JEE (Advanced) 2024 will be declared on June 15, 2024. Candidates are advised to check the official website for further updates.<br><span style="color:red;">[ Posted on May 1, 2024, 09:00 IST ]</span>
+    </div>
+    <div class="i">
+      <h2>JEE (Advanced) 2024 Counseling Information</h2>
+      The counseling for JEE (Advanced) 2024 will begin after the declaration of results. Candidates who qualify will be notified about the counseling process.<br><span style="color:red;">[ Posted on May 3, 2024, 12:00 IST ]</span>
+    </div>
+  </div>
+
+  <div class="small">
+    <div class="b2">
+      <h1 class="quick">Quick Links</h1>
+      <button class="button">Schedule</button>
+      <button class="button">Syllabus</button>
+      <button class="button">Eligibility Criteria</button>
+      <button class="button">Foreign Candidates</button>
+      <button class="button">Registration</button>
+    </div>
+    <div class="b3">
+      <h1 class="links">Important Links</h1>
+      <button class="button1">IIT Council</button>
+      <button class="button1">JEE (Main)</button>
+      <button class="button1">JoSAA</button>
+      <button class="button1">CSAB</button>
+      <button class="button1">Jee(Adv)2023 Results</button>
+    </div>
+    <div class="b4">
+      <h1 class="contact">Contact Us</h1>
+      <p>Organizing Champions<br>JEE(Advanced) 2024<br>JEE Office<br>IIT Madras<br>Chennai-600036.<br>
+      <i class="fas fa-envelope"></i> E-mail: <a href="mailto:orgjee@iitm.ac.in">orgjee@iitm.ac.in</a><br>
+      <i class="fas fa-phone"></i> Phone: <span class="phoneno">+91-44-22786581</span><br>
+      <span>Monday to Friday : 10:00 AM to 1:00 PM, 2:00 PM to 5:30 PM (Government working days only)</span>
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">Copyright © JEE (Advanced) 2024. All Rights Reserved.</div>
+
+</body>
+</html>

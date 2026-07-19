@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEE Advanced 2024 - Contact</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+  }
+  .box1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+  .a1, .a3 {
+    flex: 1;
+  }
+  .a1 img, .a3 img {
+    max-width: 120px;
+    width: 100%;
+    height: auto;
+  }
+  .a2, .a4 {
+    flex: 2;
+    text-align: center;
+  }
+  .a2 p, .a4 p {
+    margin-bottom: 5px;
+  }
+  .a2 .hindi1, .a2 .eng {
+    font-size: 28px;
+    font-weight: bold;
+  }
+  .a4 .hindi2 {
+    font-size: 22px;
+    font-weight: bold;
+  }
+  .a4 .orange {
+    color: rgb(255, 154, 2);
+    font-weight: bold;
+  }
+
+  /* Navbar */
+  .navbar {
+    background-color: #086229;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    font-weight: bold;
+  }
+  .navbar a {
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background 0.3s;
+  }
+  .navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  /* Mobile Navigation */
+  .menu-icon {
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+  }
+  .nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .nav-links a {
+    margin: 5px;
+  }
+
+  @media (max-width: 768px) {
+    .menu-icon {
+      display: block;
+    }
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      width: 100%;
+      text-align: center;
+    }
+    .nav-links.show {
+      display: flex;
+    }
+    .box1 {
+      flex-direction: column;
+      align-items: center;
+    }
+    .box1 .a2, .box1 .a4 {
+      text-align: center;
+      padding: 10px;
+    }
+    .a1 img, .a3 img {
+      max-width: 100px;
+    }
+    .content {
+      flex-direction: column;
+      align-items: center;
+      padding: 0 15px;
+    }
+    .b1, .b2, .b3, .b4 {
+      margin-bottom: 20px;
+      width: 100%;
+    }
+    .b1 h1, .b2 h2, .b3 h2, .b4 h2 {
+      font-size: 24px;
+    }
+    .button, .button1 {
+      width: 100%;
+      text-align: center;
+      padding: 15px 0;
+    }
+    .help-desk, .address {
+      font-size: 16px;
+    }
+  }
+
+  /* Footer */
+  .footer {
+    background: #086229;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  /* Section Styles */
+  .content {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+  }
+  .b1, .b2, .b3, .b4 {
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    flex: 1;
+    margin-right: 20px;
+  }
+  .b1 h1, .b2 h2, .b3 h2, .b4 h2 {
+    color: #086229;
+  }
+  .button, .button1 {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #086229;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-size: 16px;
+    text-align: center;
+    width: 100%;
+    transition: background 0.3s;
+  }
+  .button:hover, .button1:hover {
+    background-color: #06471d;
+  }
+
+  .quick-links, .important-links, .contact-details {
+    margin-top: 20px;
+  }
+
+  .important-links a {
+    display: block;
+    margin-bottom: 10px;
+    color: #086229;
+    font-weight: bold;
+  }
+  .important-links a:hover {
+    color: #004d1a;
+  }
+
+  /* Address & Help Desk */
+  .address, .help-desk {
+    margin-top: 20px;
+  }
+
+  .help-desk i {
+    margin-right: 10px;
+  }
+</style>
+
+<script>
+  function toggleMenu() {
+    var navLinks = document.getElementById("navLinks");
+    navLinks.classList.toggle("show");
+  }
+</script>
+
+</head>
+<body>
+
+  <div class="box1">
+    <div class="a1"><img src="images/jee_logo.png" alt="JEE Logo"></div>
+    <div class="a2">
+      <p class="hindi1">संयुक्त प्रवेश परीक्षा (उच्च) २०२४</p>
+      <p class="eng">Joint Entrance Examination<br>(Advanced) 2024</p>
+    </div>
+    <div class="a3"><img src="images/iit_logo.png" alt="IIT Logo"></div>
+    <div class="a4">
+      <p class="hindi2">भारतीय प्रौद्योगिकी संस्थान मद्रास</p>
+      <p class="eng">Institute of Technology Madras</p>
+      <p class="orange">आयोजन संस्थान | Organizing Institute</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <span class="menu-icon" onclick="toggleMenu()">&#9776;</span>
+    <div class="nav-links" id="navLinks">
+      <a href="basic.html">Home</a>
+      <a href="impdates.html">Important Dates</a>
+      <a href="examination.html">Examination</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="resources.html">Resources</a>
+      <a href="admission.html">Admission</a>
+      <a href="archive.html">Archive</a>
+      <a href="faq.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="b1">
+      <h1>Contact Us</h1>
+      <div class="address">
+        <p><strong>Organizing Institute:</strong> Indian Institute of Technology Madras</p>
+        <p><strong>Address:</strong> Organizing Chairperson, JEE (Advanced) 2024, IIT Madras, Chennai-600 036</p>
+        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="mailto:orgjee@iitm.ac.in">orgjee@iitm.ac.in</a></p>
+      </div>
+      <div class="help-desk">
+        <p><strong>Help Desk:</strong></p>
+        <p><i class="fas fa-phone"></i><strong>Contact No:</strong> +91-44-22786581</p>
+        <p>Monday to Friday: 10:00 AM - 5:30 PM</p>
+      </div>
+    </div>
+
+    <div class="b2">
+      <h2>Quick Links</h2>
+      <a href="#" class="button">Schedule</a>
+      <a href="#" class="button">Register for JEE</a>
+      <a href="#" class="button">Result</a>
+      <a href="#" class="button">AAT</a>
+    </div>
+
+    <div class="b3">
+      <h2>Important Links</h2>
+      <div class="important-links">
+        <a href="#">Eligibility Criteria</a>
+        <a href="#">Foreign Candidates</a>
+        <a href="#">Syllabus</a>
+        <a href="#">Registration</a>
+        <a href="#">AAT Syllabus</a>
+      </div>
+    </div>
+
+    <div class="b4">
+      <h2>Contact</h2>
+      <a href="contact.html" class="button1">Contact us</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2025 JEE (Advanced) - IIT Madras. All rights reserved.</p>
+  </div>
+
+</body>
+</html>

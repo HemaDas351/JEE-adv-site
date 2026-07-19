@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JEE (Advanced) 2024 - Admission</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      background-color: #2e7d32;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+      color: white;
+      position: relative;
+    }
+
+    .navbar h1 {
+      font-size: 1.5rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      height: 3px;
+      width: 25px;
+      background: white;
+      margin: 4px 0;
+      transition: all 0.3s;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 10px;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main-content {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    h3 {
+      color: #2e7d32;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      nav {
+        width: 100%;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        background-color: #2e7d32;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 1000;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        margin: 10px 0;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="navbar">
+    <h1>JEE (Advanced) 2024</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JEE (Advanced) 2024 - Admission</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      background-color: #2e7d32;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+      color: white;
+      position: relative;
+    }
+
+    .navbar h1 {
+      font-size: 1.5rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      height: 3px;
+      width: 25px;
+      background: white;
+      margin: 4px 0;
+      transition: all 0.3s;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin: 0 10px;
+    }
+
+    .nav-links li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main-content {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    h3 {
+      color: #2e7d32;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      nav {
+        width: 100%;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        background-color: #2e7d32;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 1000;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links li {
+        margin: 10px 0;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="navbar">
+    <h1>JEE (Advanced) 2024</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="basic.html">Home</a></li>
+        <li><a href="impdates.html">Important Dates</a></li>
+        <li><a href="examinfo.html">Exam Info</a></li>
+        <li><a href="syllabus.html">Syllabus</a></li>
+        <li><a href="mocktest.html">Mock Test</a></li>
+        <li><a href="eligibility.html">Eligibility</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li><a href="archive.html">Archive</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h2>Admission Process for JEE (Advanced) 2024</h2>
+
+    <h3>Eligibility for Admission</h3>
+    <p>
+      Candidates must qualify JEE Advanced 2024 and meet the eligibility criteria laid down by the organizing institute. Admission is based on the rank obtained in JEE Advanced.
+    </p>
+
+    <h3>Seat Allocation</h3>
+    <p>
+      Seats are allocated through the Joint Seat Allocation Authority (JoSAA). Candidates must register on the JoSAA portal and fill in their choices of courses and institutes.
+    </p>
+
+    <h3>Important Points</h3>
+    <ul>
+      <li>Candidates must keep their JEE Advanced rank card and documents ready for verification.</li>
+      <li>Admission to IITs, ISM Dhanbad, and other participating institutes depends on seat availability and category reservations.</li>
+      <li>Reporting to the allotted institute and document verification are mandatory.</li>
+      <li>Stay updated with the official JEE Advanced and JoSAA websites for announcements.</li>
+    </ul>
+
+    <h3>Documents Required at Admission</h3>
+    <ul>
+      <li>JEE Advanced 2024 Rank Card</li>
+      <li>Class 10 and 12 Mark Sheets and Certificates</li>
+      <li>Category Certificate (if applicable)</li>
+      <li>Photo ID Proof (Aadhar, Passport, etc.)</li>
+      <li>Passport Size Photographs</li>
+      <li>Other documents as specified by the institute</li>
+    </ul>
+
+    <h3>Useful Links</h3>
+    <ul>
+      <li><a href="https://josaa.nic.in/" target="_blank" rel="noopener">JoSAA Official Website</a></li>
+      <li><a href="https://jeeadv.ac.in/" target="_blank" rel="noopener">JEE Advanced Official Website</a></li>
+    </ul>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 JEE Resources. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById('navLinks');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+</body>
+
+</html>
+
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h2>Admission Process for JEE (Advanced) 2024</h2>
+
+    <h3>Eligibility for Admission</h3>
+    <p>
+      Candidates must qualify JEE Advanced 2024 and meet the eligibility criteria laid down by the organizing institute. Admission is based on the rank obtained in JEE Advanced.
+    </p>
+
+    <h3>Seat Allocation</h3>
+    <p>
+      Seats are allocated through the Joint Seat Allocation Authority (JoSAA). Candidates must register on the JoSAA portal and fill in their choices of courses and institutes.
+    </p>
+
+    <h3>Important Points</h3>
+    <ul>
+      <li>Candidates must keep their JEE Advanced rank card and documents ready for verification.</li>
+      <li>Admission to IITs, ISM Dhanbad, and other participating institutes depends on seat availability and category reservations.</li>
+      <li>Reporting to the allotted institute and document verification are mandatory.</li>
+      <li>Stay updated with the official JEE Advanced and JoSAA websites for announcements.</li>
+    </ul>
+
+    <h3>Documents Required at Admission</h3>
+    <ul>
+      <li>JEE Advanced 2024 Rank Card</li>
+      <li>Class 10 and 12 Mark Sheets and Certificates</li>
+      <li>Category Certificate (if applicable)</li>
+      <li>Photo ID Proof (Aadhar, Passport, etc.)</li>
+      <li>Passport Size Photographs</li>
+      <li>Other documents as specified by the institute</li>
+    </ul>
+
+    <h3>Useful Links</h3>
+    <ul>
+      <li><a href="https://josaa.nic.in/" target="_blank" rel="noopener">JoSAA Official Website</a></li>
+      <li><a href="https://jeeadv.ac.in/" target="_blank" rel="noopener">JEE Advanced Official Website</a></li>
+    </ul>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2024 JEE Resources. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById('navLinks');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JEE (Advanced) 2025 - Examination</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .navbar {
+      background-color: #2e7d32;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px;
+      color: white;
+      position: relative;
+    }
+
+    .navbar h1 {
+      font-size: 1.5rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      height: 3px;
+      width: 25px;
+      background: white;
+      margin: 4px 0;
+      transition: all 0.3s;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 0 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main-content {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .section h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    .section ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+
+    .footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      nav ul {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        background-color: #2e7d32;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 1000;
+      }
+
+      nav ul.show {
+        display: flex;
+      }
+
+      nav ul li {
+        margin: 10px 0;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <h1>JEE (Advanced) 2025</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="basic.html">Home</a></li>
+        <li><a href="impdates.html">Important Dates</a></li>
+        <li><a href="examination.html">Examination</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li><a href="archive.html">Archive</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h2>Examination Details - JEE (Advanced) 2025</h2>
+
+    <section class="section">
+      <h3>Exam Schedule</h3>
+      <ul>
+        <li><strong>Date:</strong> Sunday, May 18, 2025</li>
+        <li><strong>Paper 1:</strong> 09:00 AM – 12:00 PM IST</li>
+        <li><strong>Paper 2:</strong> 02:30 PM – 05:30 PM IST</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h3>Exam Pattern</h3>
+      <ul>
+        <li>The examination consists of two papers: Paper 1 and Paper 2.</li>
+        <li>Each paper is of 3 hours duration.</li>
+        <li>Both papers are compulsory.</li>
+        <li>Each paper consists of three sections: Physics, Chemistry, and Mathematics.</li>
+        <li>The question papers will consist of objective type (multiple choice and/or numerical answer type) questions designed to test comprehension, reasoning, and analytical ability of candidates.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h3>Important Instructions</h3>
+      <ul>
+        <li>Candidates must bring a printed copy of the downloaded admit card to the examination center.</li>
+        <li>Only pens, pencils, drinking water in transparent bottles, admit card, and original photo identity card are allowed inside the examination hall.</li>
+        <li>Wristwatches, mobile phones, calculators, and other electronic devices are strictly prohibited.</li>
+        <li>Candidates must report to the examination center well in advance to complete the registration formalities.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 JEE Resources. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById('navLinks');
+      navLinks.classList.toggle('show');
+    }
+  </script>
+</body>
+</html>
